@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EVENTRA | Event Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- LEFT DASHBOARD -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span>✦</span> EVENTRA
+            </div>
+
+            <div class="event-label">COLLEGE EVENT 2026</div>
+
+            <h1>
+                Create.<br>
+                Connect.<br>
+                <span>Celebrate.</span>
+            </h1>
+
+            <p class="intro">
+                One event. Endless possibilities.
+                Join us for a day of creativity,
+                technology and innovation.
+            </p>
+
+            <!-- ABSTRACT EVENT ART -->
+
+            <div class="artwork">
+
+                <div class="circle circle-one"></div>
+                <div class="circle circle-two"></div>
+                <div class="circle circle-three"></div>
+
+                <div class="art-text">
+                    <span>THINK</span>
+                    <strong>BEYOND</strong>
+                    <span>LIMITS.</span>
+                </div>
+
+                <div class="star">✳</div>
+                <div class="small-star">✦</div>
+
+            </div>
+
+
+            <!-- EVENT DETAILS -->
+
+            <div class="event-details">
+
+                <div class="detail">
+                    <span>◷</span>
+                    <div>
+                        <small>DATE</small>
+                        <strong>January 2027</strong>
+                    </div>
+                </div>
+
+                <div class="detail">
+                    <span>⌖</span>
+                    <div>
+                        <small>VENUE</small>
+                        <strong>College Auditorium</strong>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- DASHBOARD STATS -->
+
+            <div class="stats">
+
+                <div>
+                    <strong>03</strong>
+                    <small>Workshops</small>
+                </div>
+
+                <div>
+                    <strong>01</strong>
+                    <small>Big Experience</small>
+                </div>
+
+                <div>
+                    <strong>∞</strong>
+                    <small>Possibilities</small>
+                </div>
+
+            </div>
+
+            <p class="sidebar-footer">
+                © 2026 EVENTRA. ALL RIGHTS RESERVED.
+            </p>
+
+        </aside>
+
+
+        <!-- RIGHT REGISTRATION AREA -->
+
+        <main class="main-content">
+
+            <div class="top-bar">
+                <span>EVENT REGISTRATION</span>
+                <span class="live-status">● REGISTRATION OPEN</span>
+            </div>
+
+
+            <div class="form-container">
+
+                <div class="form-heading">
+
+                    <span class="tag">YOUR NEXT CHAPTER STARTS HERE</span>
+
+                    <h2>Let's get you <span>in.</span></h2>
+
+                    <p>
+                        Fill in your details and reserve your spot.
+                        Your experience begins here.
+                    </p>
+
+                </div>
+
+
+                <form id="registrationForm" novalidate>
+
+
+                    <!-- NAME -->
+
+                    <div class="form-group">
+
+                        <label for="name">FULL NAME <span>*</span></label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                            aria-describedby="nameError"
+                        >
+
+                        <small class="error" id="nameError" aria-live="polite"></small>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="email">EMAIL ADDRESS <span>*</span></label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                            aria-describedby="emailError"
+                        >
+
+                        <small class="error" id="emailError" aria-live="polite"></small>
+
+                    </div>
+
+
+                    <!-- PHONE -->
+
+                    <div class="form-group">
+
+                        <label for="phone">PHONE NUMBER <span>*</span></label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="10-digit mobile number"
+                            maxlength="10"
+                            inputmode="numeric"
+                            autocomplete="tel"
+                            required
+                            aria-describedby="phoneError"
+                        >
+
+                        <small class="error" id="phoneError" aria-live="polite"></small>
+
+                    </div>
+
+
+                    <!-- YEAR -->
+
+                    <div class="form-group">
+
+                        <label for="year">YEAR OF STUDY <span>*</span></label>
+
+                        <select
+                            id="year"
+                            required
+                            aria-describedby="yearError"
+                        >
+
+                            <option value="">Choose your year</option>
+                            <option value="1st Year">1st Year</option>
+                            <option value="2nd Year">2nd Year</option>
+                            <option value="3rd Year">3rd Year</option>
+                            <option value="4th Year">4th Year</option>
+
+                        </select>
+
+                        <small class="error" id="yearError" aria-live="polite"></small>
+
+                    </div>
+
+
+                    <!-- WORKSHOP -->
+
+                    <fieldset class="form-group">
+
+                        <legend>CHOOSE YOUR WORKSHOP <span>*</span></legend>
+
+                        <div class="workshop-options">
+
+                            <label class="workshop-card">
+
+                                <input
+                                    type="radio"
+                                    name="workshop"
+                                    value="Web Development"
+                                    aria-describedby="workshopError"
+                                >
+
+                                <span class="workshop-icon">⌘</span>
+
+                                <span>Web Development</span>
+
+                            </label>
+
+
+                            <label class="workshop-card">
+
+                                <input
+                                    type="radio"
+                                    name="workshop"
+                                    value="Artificial Intelligence"
+                                    aria-describedby="workshopError"
+                                >
+
+                                <span class="workshop-icon">✧</span>
+
+                                <span>Artificial Intelligence</span>
+
+                            </label>
+
+
+                            <label class="workshop-card">
+
+                                <input
+                                    type="radio"
+                                    name="workshop"
+                                    value="UI/UX Design"
+                                    aria-describedby="workshopError"
+                                >
+
+                                <span class="workshop-icon">◈</span>
+
+                                <span>UI/UX Design</span>
+
+                            </label>
+
+                        </div>
+
+                        <small class="error" id="workshopError" aria-live="polite"></small>
+
+                    </fieldset>
+
+
+                    <!-- TERMS -->
+
+                    <div class="terms-section">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            required
+                            aria-describedby="termsError"
+                        >
+
+                        <label for="terms">
+                            I agree to the Terms and Conditions.
+                        </label>
+
+                    </div>
+
+                    <small class="error" id="termsError" aria-live="polite"></small>
+
+
+                    <!-- SUBMIT -->
+
+                    <button type="submit" class="submit-btn">
+                        COMPLETE REGISTRATION <span>↗</span>
+                    </button>
+
+
+                    <p class="secure-text">
+                        ✦ Your information is used only for event registration.
+                    </p>
+
+                </form>
+
+
+                <!-- SUCCESS SCREEN -->
+
+                <section id="successMessage" class="success-screen" hidden>
+
+                    <div class="success-icon">✓</div>
+
+                    <span class="tag">REGISTRATION COMPLETED</span>
+
+                    <h2>You're <span>in!</span></h2>
+
+                    <p>
+                        Your registration has been successfully completed.
+                        Here's your registration summary.
+                    </p>
+
+                    <div id="summary" class="summary-card"></div>
+
+                    <button type="button" id="registerAgain" class="submit-btn">
+                        REGISTER ANOTHER PERSON ↗
+                    </button>
+
+                </section>
+
+            </div>
+
+            <footer class="main-footer">
+                MADE FOR CREATORS, THINKERS & DOERS.
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
